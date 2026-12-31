@@ -1,0 +1,121 @@
+# ShardGenerator Configuration (Official ShardMarket Addon)
+# Edit everything visually in-game with: /sgenadmin editor
+# Full documentation & AI assistant guide: plugins/ShardGenerator/AI_GUIDE.md
+
+storage:
+  # SQLITE (zero-setup WAL mode) or MYSQL
+  type: SQLITE
+  flush-interval-seconds: 45
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    database: "shardgenerator"
+    username: "root"
+    password: "change_me"
+    pool-size: 8
+    table-prefix: "sg_"
+
+limits:
+  # Base placement limit when player has no shardgenerator.limit.<amount> permission
+  default-base-limit: 3
+  # Maximum permanent bonus slots a player can gain via Shard upgrades or Slot Vouchers
+  max-bonus-slots: 25
+  # Progressive pricing for /sgen slots (+1 permanent slot upgrade)
+  slot-upgrade:
+    enabled: true
+    base-price: 1000
+    price-multiplier: 1.5
+
+generation:
+  # Scale online players' generator output with ShardMarket rank & global booster multipliers
+  use-shardmarket-multiplier: true
+  # Only generate Shards while the generator's chunk is loaded (prevents lag on unloaded chunks)
+  require-loaded-chunk: true
+  # Allow offline generation while the owner is offline (if chunk is loaded or require-loaded-chunk is false)
+  generate-while-offline: true
+
+holograms:
+  enabled: true
+  # Hologram provider: BUILTIN (default), DECENTHOLOGRAMS, or FANCYHOLOGRAMS
+  # Switch anytime in-game with: /sgenadmin hologram <builtin|decentholograms|fancyholograms>
+  provider: BUILTIN
+  view-distance-blocks: 24
+  offset-y: 1.75
+  scale: 0.72
+
+gui:
+  border-pane: "GRAY_STAINED_GLASS_PANE"
+  filler-pane: "BLACK_STAINED_GLASS_PANE"
+
+# Unlimited dynamic tiers (add, edit, or delete live in-game with /sgenadmin editor!)
+tiers:
+  '1':
+    material: "COAL_BLOCK"
+    display-name: "<#94A3B8>Coal Shard Generator"
+    shards-per-interval: 2
+    interval-seconds: 30
+    max-storage: 100
+    upgrade-cost: 250
+  '2':
+    material: "COPPER_BLOCK"
+    display-name: "<#FB923C>Copper Crystal Generator"
+    shards-per-interval: 4
+    interval-seconds: 30
+    max-storage: 250
+    upgrade-cost: 600
+  '3':
+    material: "IRON_BLOCK"
+    display-name: "<#E2E8F0>Iron Reactor Generator"
+    shards-per-interval: 7
+    interval-seconds: 25
+    max-storage: 500
+    upgrade-cost: 1250
+  '4':
+    material: "GOLD_BLOCK"
+    display-name: "<#FBBF24>Gold Conduit Generator"
+    shards-per-interval: 12
+    interval-seconds: 25
+    max-storage: 1000
+    upgrade-cost: 2500
+  '5':
+    material: "REDSTONE_BLOCK"
+    display-name: "<#F43F5E>Redstone Pulse Generator"
+    shards-per-interval: 18
+    interval-seconds: 20
+    max-storage: 2000
+    upgrade-cost: 4500
+  '6':
+    material: "LAPIS_BLOCK"
+    display-name: "<#3B82F6>Lapis Prism Generator"
+    shards-per-interval: 26
+    interval-seconds: 20
+    max-storage: 3500
+    upgrade-cost: 8000
+  '7':
+    material: "DIAMOND_BLOCK"
+    display-name: "<#38BDF8>Diamond Shard Core"
+    shards-per-interval: 38
+    interval-seconds: 15
+    max-storage: 6000
+    upgrade-cost: 14000
+  '8':
+    material: "EMERALD_BLOCK"
+    display-name: "<#10B981>Emerald Vault Core"
+    shards-per-interval: 55
+    interval-seconds: 15
+    max-storage: 10000
+    upgrade-cost: 25000
+  '9':
+    material: "NETHERITE_BLOCK"
+    display-name: "<#A855F7>Obsidian Singularity Core"
+    shards-per-interval: 80
+    interval-seconds: 12
+    max-storage: 18000
+    upgrade-cost: 45000
+  '10':
+    material: "BEACON"
+    display-name: "<#34D399>Celestial Beacon Core"
+    shards-per-interval: 125
+    interval-seconds: 10
+    max-storage: 35000
+    upgrade-cost: 0
