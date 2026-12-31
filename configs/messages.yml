@@ -1,0 +1,41 @@
+# ShardGenerator Messages (Kyori MiniMessage)
+# Hex colors downsample automatically to legacy Minecraft colors on 1.8.8 - 1.15.2.
+
+prefix: "<#10B981><bold>GENERATORS</bold> <#475569>» "
+
+general:
+  no-permission: "<prefix><#F43F5E>You don't have permission to use this command."
+  player-only: "<prefix><#F43F5E>Only players can run this command."
+  player-not-found: "<prefix><#F43F5E>Player <#F8FAFC><player> <#F43F5E>is not online."
+  invalid-number: "<prefix><#F43F5E>Please enter a valid number."
+  reloaded: "<prefix><#22C55E>Reloaded ShardGenerator config, messages, tiers, and holograms."
+
+generator:
+  placed: "<prefix><#22C55E>Placed <tier_name> <#64748B>(<#F8FAFC><placed>/<limit><#64748B>)<#94A3B8>."
+  picked-up: "<prefix><#F59E0B>Picked up <tier_name><#94A3B8>."
+  picked-up-with-shards: "<prefix><#F59E0B>Picked up <tier_name> <#94A3B8>and collected <#34D399>+<shards> Shards<#94A3B8>."
+  limit-reached: "<prefix><#F43F5E>Generator limit reached (<#F8FAFC><placed>/<limit><#F43F5E>). Buy more slots with <#10B981>/sgen slots<#F43F5E>."
+  not-owner: "<prefix><#F43F5E>That generator belongs to <#F8FAFC><owner><#F43F5E>."
+  collected: "<prefix><#22C55E>Collected <#34D399>+<shards> Shards <#94A3B8>from <tier_name><#94A3B8>."
+  collected-all: "<prefix><#22C55E>Collected <#34D399>+<shards> Shards <#94A3B8>from <#F8FAFC><count> generator(s)<#94A3B8>."
+  nothing-to-collect: "<prefix><#94A3B8>No Shards ready to collect yet."
+  upgraded: "<prefix><#22C55E>Upgraded generator to <#F8FAFC>Tier <tier> <#64748B>(<tier_name><#64748B>) <#94A3B8>for <#F59E0B><cost> Shards<#94A3B8>."
+  max-tier: "<prefix><#F59E0B>This generator is already at the maximum tier."
+  insufficient-shards: "<prefix><#F43F5E>You need <#F8FAFC><missing> more Shards <#F43F5E>for that upgrade."
+  slot-upgraded: "<prefix><#22C55E>Unlocked <#34D399>+1 Generator Slot <#94A3B8>for <#F59E0B><cost> Shards <#64748B>(Limit: <#F8FAFC><limit><#64748B>)<#94A3B8>."
+  slot-max-reached: "<prefix><#F59E0B>You already reached the maximum bonus generator slots (<#F8FAFC><max><#F59E0B>)."
+  slot-upgrades-disabled: "<prefix><#F43F5E>In-game slot upgrades are currently disabled."
+  voucher-redeemed: "<prefix><#22C55E>Redeemed <#34D399>+<slots> Generator Slot(s) <#64748B>(New Limit: <#F8FAFC><limit><#64748B>)<#94A3B8>."
+  teleported: "<prefix><#10B981>Teleported to your <tier_name><#94A3B8>."
+
+admin:
+  gave-generator: "<prefix><#22C55E>Gave <#F8FAFC><amount>x Tier <tier> <#94A3B8>generator to <#F8FAFC><player><#94A3B8>."
+  gave-voucher: "<prefix><#22C55E>Gave <#F8FAFC><amount>x +<slots> Slot Voucher <#94A3B8>to <#F8FAFC><player><#94A3B8>."
+  set-limit: "<prefix><#22C55E>Set <#F8FAFC><player><#94A3B8>'s bonus generator slots to <#34D399><bonus><#94A3B8>."
+  tier-not-found: "<prefix><#F43F5E>No generator tier found with ID <#F8FAFC><tier><#F43F5E>."
+  editor-saved: "<prefix><#22C55E>Saved changes to <#F8FAFC>config.yml <#94A3B8>and updated live generators."
+  tier-created: "<prefix><#22C55E>Created <#F8FAFC>Tier <tier><#94A3B8>. Click it to customize!"
+  tier-deleted: "<prefix><#F59E0B>Deleted <#F8FAFC>Tier <tier> <#94A3B8>from config.yml."
+  cannot-delete-last-tier: "<prefix><#F43F5E>You must keep at least 1 generator tier."
+  chat-prompt: "<prefix><#10B981><prompt> <#64748B>(Type <#F43F5E>cancel <#64748B>to abort)"
+  chat-cancelled: "<prefix><#94A3B8>Cancelled editor input."
